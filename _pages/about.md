@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Senior Research Scientist at [Zoom](https://www.zoom.com/) GenAI in Seattle, WA, where I lead the development of Zoom's self-trained LLMs for meeting summary. Previously, I was a Senior Researcher at [Tencent AI Lab](https://ailab.tencent.com/ailab/en/index), working on LLMs, vision-language models, and agents, and a Researcher at [Bell Labs](https://www.bell-labs.com/), working on deep learning and video understanding.
+I am a Senior Research Scientist at [Zoom](https://www.zoom.com/) GenAI in Seattle, WA, where I lead the development of Zoom's self-trained LLMs for meeting summary. Previously, I was a Senior Researcher at [Tencent](https://www.tencent.com/) AI Lab, working on LLMs, vision-language models, and agents, and a Researcher at [Bell Labs](https://www.bell-labs.com/), working on deep learning and video understanding.
 
 Contact me
 ======
