@@ -11,27 +11,23 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Electrical Engineering, Rensselaer Polytechnic Institute
-* M.S. in Applied Mathematics, Rensselaer Polytechnic Institute
+* Ph.D in Electrical Engineering and M.S. in Applied Mathematics, Rensselaer Polytechnic Institute
 * M.S. in Electronic Engineering, Tsinghua University
 * B.S. in Electronic Engineering, Tsinghua University
 
 Work Experience
 ======
+* August 2025: Senior Research Scientist
+  * Zoom GenAI, Seattle, WA
+  * Directions: LLMs, Meeting Summary, Agents
+
 * April 2019: Senior Researcher
   * Tencent AI Lab, Seattle, WA
   * Directions: LLMs, LVLMs, Natural Language Processing, Deep Learning
-  * Supervisor: Dr. Dong Yu
 
 * June 2015: Researcher
   * Bell Labs, Murray Hill, NJ
   * Directions: Deep Learning, Computer Vision, Machine Learning
-  * Supervisor: Dr. Larry O'Gorman
-
-* August 2010: Research Assistant
-  * Rensselaer Polytechnic Institute, Troy, NY
-  * Directions: Computer Vision, Machine Learning
-  * Supervisor: Prof. Qiang Ji
 
 <!-- Skills
 ======
@@ -64,4 +60,4 @@ Service
 ======
 * Serve as reviewer for conferences including ICLR, NeurIPS, ACL, EMNLP, NAACL, CVPR, AAAI, etc.
 * Serve as reviewer for journals including IEEE Trans. PAMI, IEEE Trans. Audo Speech Lang. Process., PRL, etc.
-* Serve as area chair for ICPR.
+* Serve as area chair for ARR.
