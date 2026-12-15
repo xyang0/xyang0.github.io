@@ -16,11 +16,10 @@ Email: xiaoyang.wangs AT gmail DOT com
 Research Highlights
 ======
 * **Zoom Meeting Summary**: Leading Zoom's self-trained summary models from data to production. Our latest model serves AI Companion meeting summary and My Notes at about half the cost of its predecessor.
+  * [Speech Summarization API](https://www.zoom.com/en/products/ai-services/speech-summarization-api/): Transcribes and summarizes meetings, calls, and other speech in one API call.
+  * [Text Summarization API](https://www.zoom.com/en/products/ai-services/summarizer-api/): Summarizes transcripts and long text, with adjustable summary length.
 
-* **[R-Zero](https://chengsong-huang.github.io/R-Zero.github.io/)**: Self-evolving reasoning LLMs from zero data. A Challenger and a Solver co-evolve from one base model, with no human-curated data or labels. Code is released.
-
-* **[Persona Hub](https://github.com/tencent-ailab/persona-hub)**: Scaling synthetic data creation for LLM post-training with 1 billion personas. Part of the synthetic personas and synthetic data are released.
-
-* **[Multi-Modal Chart (MMC)](https://huggingface.co/datasets/xywang1/MMC)**: Enabling LVLMs with chart understanding using synthetic vision-language data from arXiv. Training and benchmark data are released.
-
-* **[DSBench](https://github.com/liqiangjing/dsbench)**: How far are LLM-based data science agents to becoming data science experts? Our study gives the first glimpse with the benchmark data released.
+* **Self-Improving LLMs**: Toward recursive self-improvement (**RSI**), where models create their own training data, learn from it, and take on the research work themselves.
+  * [Persona Hub](https://github.com/tencent-ailab/persona-hub): Synthetic data creation at scale with 1 billion personas. Data released.
+  * [R-Zero](https://chengsong-huang.github.io/R-Zero.github.io/): Self-evolving reasoning from zero human-curated data. Code released.
+  * [DSBench](https://github.com/liqiangjing/dsbench): How far are data science agents from becoming data science experts? Benchmark released.

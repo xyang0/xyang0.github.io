@@ -11,22 +11,22 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Electrical Engineering and M.S. in Applied Mathematics, Rensselaer Polytechnic Institute
-* M.S. in Electronic Engineering, Tsinghua University
-* B.S. in Electronic Engineering, Tsinghua University
+* **Ph.D.** in Electrical Engineering and **M.S.** in Applied Mathematics, *Rensselaer Polytechnic Institute*
+* **M.S.** in Electronic Engineering, *Tsinghua University*
+* **B.S.** in Electronic Engineering, *Tsinghua University*
 
 Work Experience
 ======
-* August 2025: Senior Research Scientist
-  * Zoom GenAI, Seattle, WA
+* **Senior Research Scientist**, Zoom GenAI, Seattle, WA
+  * *August 2025 – Present*
   * Directions: LLMs, Meeting Summary, Agents
 
-* April 2019: Senior Researcher
-  * Tencent AI Lab, Seattle, WA
+* **Senior Researcher**, Tencent AI Lab, Seattle, WA
+  * *April 2019 – August 2025*
   * Directions: LLMs, LVLMs, Natural Language Processing, Deep Learning
 
-* June 2015: Researcher
-  * Bell Labs, Murray Hill, NJ
+* **Researcher**, Bell Labs, Murray Hill, NJ
+  * *June 2015 – April 2019*
   * Directions: Deep Learning, Computer Vision, Machine Learning
 
 <!-- Skills
@@ -58,6 +58,6 @@ Work Experience
 
 Service
 ======
-* Serve as reviewer for conferences including ICLR, NeurIPS, ACL, EMNLP, NAACL, CVPR, AAAI, etc.
-* Serve as reviewer for journals including IEEE Trans. PAMI, IEEE Trans. Audo Speech Lang. Process., PRL, etc.
-* Serve as area chair for ARR.
+* **Area Chair**: *ACL Rolling Review (ARR)*
+* **Conference Reviewer**: *ICLR, NeurIPS, ACL, EMNLP, NAACL, CVPR, AAAI*, etc.
+* **Journal Reviewer**: *IEEE Trans. PAMI, IEEE/ACM Trans. Audio, Speech, and Language Processing, Pattern Recognition Letters*, etc.
