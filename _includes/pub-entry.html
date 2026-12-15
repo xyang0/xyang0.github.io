@@ -1,0 +1,8 @@
+{% comment %} One publication. Pass p=<entry from _data/publications.yml>. {% endcomment %}
+{% assign p = include.p %}
+{% if p.url %}{% assign href = p.url %}{% else %}{% capture href %}https://scholar.google.com/scholar?q={{ p.title | url_encode }}{% endcapture %}{% endif %}
+<li class="pub">
+  <a class="pub__title" href="{{ href }}">{{ p.title }}</a>
+  <div class="pub__authors">{{ p.authors | replace: "X Wang", "<strong>X Wang</strong>" }}</div>
+  <div class="pub__venue">{% if p.venue %}{{ p.venue }}{% elsif p.number %}{{ p.number }}{% endif %}{% for l in p.links %} <a href="{{ l.url }}">[{{ l.name }}]</a>{% endfor %}</div>
+</li>

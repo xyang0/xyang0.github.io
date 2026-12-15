@@ -1,0 +1,349 @@
+# Publication list rendered by _pages/publications.html.
+# Source: Google Scholar profile (Dec 2026), de-duplicated.
+#
+# Fields:
+#   title, authors, venue, year   required
+#   url        optional; the title links here (else to a Google Scholar search for the title)
+#   links      optional; extra links shown after the venue, e.g. [Code](...)
+#   selected   optional; true also lists the paper under "Selected Publications"
+# Keep entries newest first; the page groups them by year in this order.
+
+papers:
+  # ---------------- 2026 ----------------
+  - title: "R-Zero: Self-Evolving Reasoning LLM from Zero Data"
+    authors: "C Huang, W Yu, X Wang, H Zhang, Z Li, R Li, J Huang, H Mi, D Yu"
+    venue: "ICLR 2026"
+    year: 2026
+    url: "https://arxiv.org/abs/2508.05004"
+    links:
+      - { name: "Project", url: "https://chengsong-huang.github.io/R-Zero.github.io/" }
+      - { name: "Code", url: "https://github.com/Chengsong-Huang/R-Zero" }
+    selected: true
+  - title: "Parallel-R1: Towards Parallel Thinking via Reinforcement Learning"
+    authors: "T Zheng, H Zhang, W Yu, X Wang, H Xing, R Dai, R Liu, H Bao, C Huang, …"
+    venue: "ICLR 2026"
+    year: 2026
+    selected: true
+  - title: "An Empirical Study of Harness Design for Coding Agents"
+    authors: "RZ Fan, Z Zhang, S Ma, Y Hu, S Wang, K Song, F Liu, H Zamani, X Wang"
+    venue: "arXiv 2026"
+    year: 2026
+    url: "https://arxiv.org/abs/2609.20804"
+    selected: true
+  - title: "CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use"
+    authors: "Z Zhang, K Song, X Wang, Y Hu, W Yan, C Zhao, HP Zou, H Deng, …"
+    venue: "arXiv 2026"
+    year: 2026
+    url: "https://arxiv.org/abs/2602.12268"
+  - title: "A Versatile Multimodal Agent for Multimedia Content Generation"
+    authors: "D Zhang, W Yao, X Wang, Y Hu, J Luo, D Yu"
+    venue: "arXiv 2026"
+    year: 2026
+    url: "https://arxiv.org/abs/2601.03250"
+
+  # ---------------- 2025 ----------------
+  - title: "Router-Tuning: A Simple and Effective Approach for Dynamic Depth"
+    authors: "S He, T Ge, G Sun, B Tian, X Wang, D Yu"
+    venue: "EMNLP 2025"
+    year: 2025
+    links:
+      - { name: "arXiv", url: "https://arxiv.org/abs/2410.13184" }
+  - title: "Cognitive Kernel-Pro: A Framework for Deep Research Agents and Agent Foundation Models Training"
+    authors: "T Fang, Z Zhang, X Wang, R Wang, C Qin, Y Wan, JY Ma, C Zhang, …"
+    venue: "arXiv 2025"
+    year: 2025
+    url: "https://arxiv.org/abs/2508.00414"
+  - title: "OpenCharacter: Training Customizable Role-Playing LLMs with Large-Scale Synthetic Personas"
+    authors: "X Wang, H Zhang, T Ge, W Yu, D Yu, D Yu"
+    venue: "arXiv 2025"
+    year: 2025
+    url: "https://arxiv.org/abs/2501.15427"
+  - title: "DeFine: Enhancing LLM Decision-Making with Factor Profiles and Analogical Reasoning"
+    authors: "Y Hu, X Wang, W Yao, Y Lu, D Zhang, H Foroosh, D Yu, F Liu"
+    venue: "Findings of ACL 2025"
+    year: 2025
+  - title: "DSBench: How Far Are Data Science Agents to Becoming Data Science Experts?"
+    authors: "L Jing, Z Huang, X Wang, W Yao, W Yu, K Ma, H Zhang, X Du, D Yu"
+    venue: "ICLR 2025"
+    year: 2025
+    links:
+      - { name: "Code", url: "https://github.com/liqiangjing/dsbench" }
+    selected: true
+
+  # ---------------- 2024 ----------------
+  - title: "Skills-in-Context: Unlocking Compositionality in Large Language Models"
+    authors: "J Chen, X Pan, D Yu, K Song, X Wang, D Yu, J Chen"
+    venue: "Findings of EMNLP 2024"
+    year: 2024
+  - title: "Scaling Synthetic Data Creation with 1,000,000,000 Personas"
+    authors: "X Chan, X Wang, D Yu, H Mi, D Yu"
+    venue: "arXiv 2024"
+    year: 2024
+    url: "https://arxiv.org/abs/2406.20094"
+    links:
+      - { name: "Code", url: "https://github.com/tencent-ailab/persona-hub" }
+    selected: true
+  - title: "When Reasoning Meets Information Aggregation: A Case Study with Sports Narratives"
+    authors: "Y Hu, K Song, S Cho, X Wang, W Yao, H Foroosh, D Yu, F Liu"
+    venue: "EMNLP 2024"
+    year: 2024
+  - title: "Towards Improving Interpretability of Language Model Generation through a Structured Knowledge Discovery Approach"
+    authors: "S Liu, H Wu, G Deng, J Chen, X Wang, L Song"
+    venue: "IEEE JSTSP 2024"
+    year: 2024
+  - title: "Polarity Calibration for Opinion Summarization"
+    authors: "Y Lei, K Song, S Cho, X Wang, R Huang, D Yu"
+    venue: "NAACL 2024"
+    year: 2024
+  - title: "Can Large Language Models do Analytical Reasoning?"
+    authors: "Y Hu, K Song, S Cho, X Wang, H Foroosh, D Yu, F Liu"
+    venue: "arXiv 2024"
+    year: 2024
+    url: "https://arxiv.org/abs/2403.04031"
+  - title: "SportsMetrics: Blending Text and Numerical Data to Understand Information Fusion in LLMs"
+    authors: "Y Hu, K Song, S Cho, X Wang, H Foroosh, D Yu, F Liu"
+    venue: "ACL 2024"
+    year: 2024
+  - title: "SPECTRUM: Speaker-Enhanced Pre-Training for Long Dialogue Summarization"
+    authors: "S Cho, K Song, C Zhao, X Wang, D Yu"
+    venue: "arXiv 2024"
+    year: 2024
+    url: "https://arxiv.org/abs/2401.17597"
+  - title: "InFoBench: Evaluating Instruction Following Ability in Large Language Models"
+    authors: "Y Qin, K Song, Y Hu, W Yao, S Cho, X Wang, X Wu, F Liu, P Liu, D Yu"
+    venue: "Findings of ACL 2024"
+    year: 2024
+    selected: true
+  - title: "MMC: Advancing Multimodal Chart Understanding with Large-scale Instruction Tuning"
+    authors: "F Liu, X Wang, W Yao, J Chen, K Song, S Cho, Y Yacoob, D Yu"
+    venue: "NAACL 2024"
+    year: 2024
+    links:
+      - { name: "Data", url: "https://huggingface.co/datasets/xywang1/MMC" }
+    selected: true
+  - title: "From Language Modeling to Instruction Following: Understanding the Behavior Shift in LLMs after Instruction Tuning"
+    authors: "X Wu, W Yao, J Chen, X Pan, X Wang, N Liu, D Yu"
+    venue: "NAACL 2024"
+    year: 2024
+
+  # ---------------- 2023 ----------------
+  - title: "DecipherPref: Analyzing Influential Factors in Human Preference Judgments via GPT-4"
+    authors: "Y Hu, K Song, S Cho, X Wang, H Foroosh, F Liu"
+    venue: "EMNLP 2023"
+    year: 2023
+  - title: "More Than Spoken Words: Nonverbal Message Extraction and Generation"
+    authors: "D Yu, X Wang, W Chen, N Du, L Wang, H Mi, D Yu"
+    venue: "EMNLP 2023"
+    year: 2023
+  - title: "Zebra: Extending Context Window with Layerwise Grouped Local-Global Attention"
+    authors: "K Song, X Wang, S Cho, X Pan, D Yu"
+    venue: "arXiv 2023"
+    year: 2023
+    url: "https://arxiv.org/abs/2312.08618"
+  - title: "Unsupervised Multi-document Summarization with Holistic Inference"
+    authors: "H Zhang, S Cho, K Song, X Wang, H Wang, J Zhang, D Yu"
+    venue: "IJCNLP-AACL 2023"
+    year: 2023
+  - title: "OASum: Large-Scale Open Domain Aspect-based Summarization"
+    authors: "X Yang, K Song, S Cho, X Wang, X Pan, L Petzold, D Yu"
+    venue: "Findings of ACL 2023"
+    year: 2023
+  - title: "Generating User-Engaging News Headlines"
+    authors: "P Cai, K Song, S Cho, H Wang, X Wang, H Yu, F Liu, D Yu"
+    venue: "ACL 2023"
+    year: 2023
+
+  # ---------------- 2022 ----------------
+  - title: "Z-LaVI: Zero-Shot Language Solver Fueled by Visual Imagination"
+    authors: "Y Yang, W Yao, H Zhang, X Wang, D Yu, J Chen"
+    venue: "EMNLP 2022"
+    year: 2022
+  - title: "Salience Allocation as Guidance for Abstractive Summarization"
+    authors: "F Wang, K Song, H Zhang, L Jin, S Cho, W Yao, X Wang, M Chen, D Yu"
+    venue: "EMNLP 2022"
+    year: 2022
+  - title: "Toward Unifying Text Segmentation and Long Document Summarization"
+    authors: "S Cho, K Song, X Wang, F Liu, D Yu"
+    venue: "EMNLP 2022"
+    year: 2022
+  - title: "Meta-Learning without Data via Wasserstein Distributionally-Robust Model Fusion"
+    authors: "Z Wang, X Wang, L Shen, Q Suo, K Song, D Yu, Y Shen, M Gao"
+    venue: "UAI 2022"
+    year: 2022
+  - title: "Towards Abstractive Grounded Summarization of Podcast Transcripts"
+    authors: "K Song, C Li, X Wang, D Yu, F Liu"
+    venue: "ACL 2022"
+    year: 2022
+
+  # ---------------- 2021 ----------------
+  - title: "NaturalConv: A Chinese Dialogue Dataset Towards Multi-turn Topic-driven Conversation"
+    authors: "X Wang, C Li, J Zhao, D Yu"
+    venue: "AAAI 2021"
+    year: 2021
+
+  # ---------------- 2020 ----------------
+  - title: "Automatic Summarization of Open-Domain Podcast Episodes"
+    authors: "K Song, C Li, X Wang, D Yu, F Liu"
+    venue: "TREC 2020"
+    year: 2020
+  - title: "Requet: Real-Time QoE Metric Detection for Encrypted YouTube Traffic"
+    authors: "C Gutterman, K Guo, S Arora, T Gilliland, X Wang, L Wu, E Katz-Bassett, …"
+    venue: "ACM TOMM 2020"
+    year: 2020
+  - title: "Towards Faithful Neural Table-to-Text Generation with Content-Matching Constraints"
+    authors: "Z Wang, X Wang, B An, D Yu, C Chen"
+    venue: "ACL 2020"
+    year: 2020
+    selected: true
+
+  # ---------------- 2019 ----------------
+  - title: "Lipschitz Learning for Signal Recovery"
+    authors: "H Jiang, JH Ahn, X Wang"
+    venue: "arXiv 2019"
+    year: 2019
+    url: "https://arxiv.org/abs/1910.02142"
+  - title: "Requet: Real-Time QoE Detection for Encrypted YouTube Traffic"
+    authors: "C Gutterman, K Guo, S Arora, X Wang, L Wu, …"
+    venue: "ACM MMSys 2019"
+    year: 2019
+  - title: "STA: Spatial-Temporal Attention for Large-Scale Video-based Person Re-Identification"
+    authors: "Y Fu, X Wang, Y Wei, T Huang"
+    venue: "AAAI 2019"
+    year: 2019
+    selected: true
+
+  # ---------------- 2018 ----------------
+  - title: "Balancing Video Analytics Processing and Bandwidth for Edge-Cloud Networks"
+    authors: "L O'Gorman, X Wang"
+    venue: "ICPR 2018"
+    year: 2018
+  - title: "Request-and-Reverify: Hierarchical Hypothesis Testing for Concept Drift Detection with Expensive Labels"
+    authors: "S Yu, X Wang, JC Principe"
+    venue: "IJCAI 2018"
+    year: 2018
+
+  # ---------------- 2017 ----------------
+  - title: "Hierarchical Context Modeling for Video Event Recognition"
+    authors: "X Wang, Q Ji"
+    venue: "IEEE TPAMI 2017"
+    year: 2017
+
+  # ---------------- 2016 ----------------
+  - title: "Multilingual Articulatory Features Augmentation Learning"
+    authors: "Y Zhao, R Zhao, X Wang, Q Ji"
+    venue: "ICPR 2016"
+    year: 2016
+  - title: "Taxonomy Augmented Object Recognition"
+    authors: "X Wang, Y Zhao, Q Ji"
+    venue: "ICPR 2016"
+    year: 2016
+  - title: "Object Recognition with Hidden Attributes"
+    authors: "X Wang, Q Ji"
+    venue: "IJCAI 2016"
+    year: 2016
+
+  # ---------------- 2015 ----------------
+  - title: "Shared Speech Attribute Augmentation for English-Tibetan Cross-Language Phone Recognition"
+    authors: "Y Zhao, N Zhou, L Zhang, L Wu, R Zheng, X Wang, Q Ji"
+    venue: "IEEE ISSPIT 2015"
+    year: 2015
+  - title: "An End-to-End System for Content-Based Video Retrieval Using Behavior, Actions, and Appearance with Interactive Query Refinement"
+    authors: "A Hoogs, AGA Perera, R Collins, A Basharat, K Fieldhouse, C Atkins, …"
+    venue: "IEEE AVSS 2015"
+    year: 2015
+  - title: "Video Event Recognition with Deep Hierarchical Context Model"
+    authors: "X Wang, Q Ji"
+    venue: "CVPR 2015"
+    year: 2015
+
+  # ---------------- 2014 ----------------
+  - title: "Learning with Hidden Information"
+    authors: "Z Wang, X Wang, Q Ji"
+    venue: "ICPR 2014"
+    year: 2014
+  - title: "Context Augmented Dynamic Bayesian Networks for Event Recognition"
+    authors: "X Wang, Q Ji"
+    venue: "Pattern Recognition Letters 2014"
+    year: 2014
+  - title: "Attribute Augmentation with Sparse Coding"
+    authors: "X Wang, Q Ji"
+    venue: "ICPR 2014"
+    year: 2014
+  - title: "A Hierarchical Context Model for Event Recognition in Surveillance Video"
+    authors: "X Wang, Q Ji"
+    venue: "CVPR 2014"
+    year: 2014
+
+  # ---------------- 2013 ----------------
+  - title: "A Unified Probabilistic Approach Modeling Relationships between Attributes and Objects"
+    authors: "X Wang, Q Ji"
+    venue: "ICCV 2013"
+    year: 2013
+
+  # ---------------- 2012 ----------------
+  - title: "Learning Dynamic Bayesian Network Discriminatively for Human Activity Recognition"
+    authors: "X Wang, Q Ji"
+    venue: "ICPR 2012"
+    year: 2012
+  - title: "Incorporating Contextual Knowledge to Dynamic Bayesian Networks for Event Recognition"
+    authors: "X Wang, Q Ji"
+    venue: "ICPR 2012"
+    year: 2012
+  - title: "A Novel Probabilistic Approach Utilizing Clip Attribute as Hidden Knowledge for Event Recognition"
+    authors: "X Wang, Q Ji"
+    venue: "ICPR 2012"
+    year: 2012
+
+  # ---------------- 2011 ----------------
+  - title: "A Large-Scale Benchmark Dataset for Event Recognition in Surveillance Video"
+    authors: "S Oh, A Hoogs, A Perera, N Cuntoor, CC Chen, JT Lee, S Mukherjee, …"
+    venue: "CVPR 2011"
+    year: 2011
+    links:
+      - { name: "Demo, AVSS 2011", url: "https://scholar.google.com/scholar?q=AVSS+2011+demo+session+A+large-scale+benchmark+dataset+for+event+recognition+in+surveillance+video" }
+  - title: "Activity Modeling and Recognition Using Probabilistic Graphical Models"
+    authors: "X Wang, Z Zeng, Q Ji"
+    venue: "Book chapter, Emerging Topics in Computer Vision and Its Applications, 2011"
+    year: 2011
+
+  # ---------------- 2010 ----------------
+  - title: "A Novel Seal Imprint Verification Method Based on Analysis of Difference Images and Symbolic Representation"
+    authors: "X Wang, Y Chen"
+    venue: "Computational Forensics (IWCF) 2010"
+    year: 2010
+
+  # ---------------- 2009 ----------------
+  - title: "Seal Image Registration Based on Shape and Layout Characteristics"
+    authors: "X Wang, Y Chen"
+    venue: "CISP 2009"
+    year: 2009
+
+patents:
+  - title: "Salience-Aware Cross-Attention for Abstractive Summarization"
+    authors: "K Song, F Wang, X Wang, S Cho, D Yu"
+    number: "US Patent 12,347,218"
+    year: 2025
+  - title: "Nonverbal Message Extraction and Generation"
+    authors: "D Yu, X Wang, H Mi, D Yu"
+    number: "US Patent App. 18/384,428"
+    year: 2025
+  - title: "Unifying Text Segmentation and Long Document Summarization"
+    authors: "S Cho, K Song, X Wang, D Yu"
+    number: "US Patent 12,147,757"
+    year: 2024
+  - title: "Method and Apparatus for One-Shot Natural Language Processing Using Visual Imagination"
+    authors: "W Yao, H Zhang, X Wang, D Yu, J Chen"
+    number: "US Patent App. 18/077,693"
+    year: 2024
+  - title: "Data Processing Apparatus Configured to Recover a Network Connection"
+    authors: "R Levy, L O'Gorman, X Wang"
+    number: "US Patent 10,244,010"
+    year: 2019
+  - title: "Recovering Images from Compressive Measurements Using Machine Learning"
+    authors: "H Jiang, JH Ahn, X Wang"
+    number: "US Patent App. 16/158,097"
+    year: 2018
+  - title: "Learning Apparatus Configured to Perform Accelerated Learning"
+    authors: "L O'Gorman, R Levy, X Wang"
+    number: "US Patent App. 15/443,136"
+    year: 2018

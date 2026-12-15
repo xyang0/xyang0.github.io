@@ -5,32 +5,27 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<div class="pubs-intro">
+  {% if site.author.googlescholar %}<p>You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>{% endif %}
+  <p>Jump to: <a href="#selected">Selected</a> · <a href="#all">All Papers</a> · <a href="#patents">Patents</a></p>
+</div>
 
-{% include base_path %}
+<h1 id="selected">Selected Publications</h1>
+<ul class="pubs">
+{% assign selected = site.data.publications.papers | where: "selected", true %}
+{% for p in selected %}{% include pub-entry.html p=p %}{% endfor %}
+</ul>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h1 id="all" class="pubs-section">All Papers</h1>
+{% assign by_year = site.data.publications.papers | group_by: "year" %}
+{% for group in by_year %}
+<h2>{{ group.name }}</h2>
+<ul class="pubs">
+{% for p in group.items %}{% include pub-entry.html p=p %}{% endfor %}
+</ul>
+{% endfor %}
 
-
-
+<h1 id="patents" class="pubs-section">Patents</h1>
+<ul class="pubs">
+{% for p in site.data.publications.patents %}{% include pub-entry.html p=p %}{% endfor %}
+</ul>
