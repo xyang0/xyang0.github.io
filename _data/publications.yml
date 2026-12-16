@@ -23,12 +23,16 @@ papers:
     authors: "T Zheng, H Zhang, W Yu, X Wang, H Xing, R Dai, R Liu, H Bao, C Huang, …"
     venue: "ICLR 2026"
     year: 2026
+    links:
+      - { name: "Code", url: "https://github.com/zhengkid/Parallel-R1" }
     selected: true
   - title: "An Empirical Study of Harness Design for Coding Agents"
     authors: "RZ Fan, Z Zhang, S Ma, Y Hu, S Wang, K Song, F Liu, H Zamani, X Wang"
     venue: "arXiv 2026"
     year: 2026
     url: "https://arxiv.org/abs/2609.20804"
+    links:
+      - { name: "Project", url: "https://rzfan525.github.io/coding-harness-design/" }
     selected: true
   - title: "CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use"
     authors: "Z Zhang, K Song, X Wang, Y Hu, W Yan, C Zhao, HP Zou, H Deng, …"
@@ -53,11 +57,19 @@ papers:
     venue: "arXiv 2025"
     year: 2025
     url: "https://arxiv.org/abs/2508.00414"
+    links:
+      - { name: "Code", url: "https://github.com/Tencent/CognitiveKernel-Pro" }
+      - { name: "Model", url: "https://huggingface.co/CognitiveKernel/Qwen3-8B-CK-Pro" }
+      - { name: "Query Data", url: "https://huggingface.co/datasets/CognitiveKernel/CognitiveKernel-Pro-Query" }
+      - { name: "SFT Data", url: "https://huggingface.co/datasets/CognitiveKernel/CognitiveKernel-Pro-SFT" }
   - title: "OpenCharacter: Training Customizable Role-Playing LLMs with Large-Scale Synthetic Personas"
     authors: "X Wang, H Zhang, T Ge, W Yu, D Yu, D Yu"
     venue: "arXiv 2025"
     year: 2025
     url: "https://arxiv.org/abs/2501.15427"
+    links:
+      - { name: "Data", url: "https://huggingface.co/datasets/xywang1/OpenCharacter" }
+      - { name: "Eval Code", url: "https://github.com/xyang0/PersonaGym" }
   - title: "DeFine: Enhancing LLM Decision-Making with Factor Profiles and Analogical Reasoning"
     authors: "Y Hu, X Wang, W Yao, Y Lu, D Zhang, H Foroosh, D Yu, F Liu"
     venue: "Findings of ACL 2025"
@@ -67,7 +79,9 @@ papers:
     venue: "ICLR 2025"
     year: 2025
     links:
+      - { name: "Project", url: "https://liqiangjing.github.io/dsbench.github.io/" }
       - { name: "Code", url: "https://github.com/liqiangjing/dsbench" }
+      - { name: "Data", url: "https://huggingface.co/datasets/liqiang888/DSBench" }
     selected: true
 
   # ---------------- 2024 ----------------
@@ -82,6 +96,7 @@ papers:
     url: "https://arxiv.org/abs/2406.20094"
     links:
       - { name: "Code", url: "https://github.com/tencent-ailab/persona-hub" }
+      - { name: "Data", url: "https://huggingface.co/datasets/proj-persona/PersonaHub" }
     selected: true
   - title: "When Reasoning Meets Information Aggregation: A Case Study with Sports Narratives"
     authors: "Y Hu, K Song, S Cho, X Wang, W Yao, H Foroosh, D Yu, F Liu"
@@ -113,12 +128,16 @@ papers:
     authors: "Y Qin, K Song, Y Hu, W Yao, S Cho, X Wang, X Wu, F Liu, P Liu, D Yu"
     venue: "Findings of ACL 2024"
     year: 2024
+    links:
+      - { name: "Code", url: "https://github.com/qinyiwei/InfoBench" }
+      - { name: "Data", url: "https://huggingface.co/datasets/kqsong/InFoBench" }
     selected: true
   - title: "MMC: Advancing Multimodal Chart Understanding with Large-scale Instruction Tuning"
     authors: "F Liu, X Wang, W Yao, J Chen, K Song, S Cho, Y Yacoob, D Yu"
     venue: "NAACL 2024"
     year: 2024
     links:
+      - { name: "Code", url: "https://github.com/FuxiaoLiu/MMC" }
       - { name: "Data", url: "https://huggingface.co/datasets/xywang1/MMC" }
     selected: true
   - title: "From Language Modeling to Instruction Following: Understanding the Behavior Shift in LLMs after Instruction Tuning"
