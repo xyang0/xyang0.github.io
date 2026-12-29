@@ -35,7 +35,7 @@ papers:
       - { name: "Project", url: "https://rzfan525.github.io/coding-harness-design/" }
     selected: true
   - title: "CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use"
-    authors: "Z Zhang, K Song, X Wang, Y Hu, W Yan, C Zhao, HP Zou, H Deng, …"
+    authors: "Z Zhang, K Song, Xun Wang, Y Hu, W Yan, C Zhao, HP Zou, H Deng, SR Indurthi, S Liu, S Ma, X Wang, XE Wang, S Wang"
     venue: "arXiv 2026"
     year: 2026
     url: "https://arxiv.org/abs/2602.12268"
@@ -70,11 +70,11 @@ papers:
     links:
       - { name: "Data", url: "https://huggingface.co/datasets/xywang1/OpenCharacter" }
       - { name: "Eval Code", url: "https://github.com/xyang0/PersonaGym" }
-  - title: "DeFine: Enhancing LLM Decision-Making with Factor Profiles and Analogical Reasoning"
+  - title: "DeFine: Decision-Making with Analogical Reasoning over Factor Profiles"
     authors: "Y Hu, X Wang, W Yao, Y Lu, D Zhang, H Foroosh, D Yu, F Liu"
     venue: "Findings of ACL 2025"
     year: 2025
-  - title: "DSBench: How Far Are Data Science Agents to Becoming Data Science Experts?"
+  - title: "DSBench: How Far Are Data Science Agents from Becoming Data Science Experts?"
     authors: "L Jing, Z Huang, X Wang, W Yao, W Yu, K Ma, H Zhang, X Du, D Yu"
     venue: "ICLR 2025"
     year: 2025
@@ -90,7 +90,7 @@ papers:
     venue: "Findings of EMNLP 2024"
     year: 2024
   - title: "Scaling Synthetic Data Creation with 1,000,000,000 Personas"
-    authors: "X Chan, X Wang, D Yu, H Mi, D Yu"
+    authors: "T Ge, X Chan, X Wang, D Yu, H Mi, D Yu"
     venue: "arXiv 2024"
     year: 2024
     url: "https://arxiv.org/abs/2406.20094"
@@ -338,31 +338,23 @@ papers:
     year: 2009
 
 patents:
+  - title: "Nonverbal Message Extraction and Generation"
+    authors: "D Yu, X Wang, H Mi, D Yu"
+    number: "US Patent 12,614,041"
+    year: 2026
+  - title: "Method and Apparatus for Zero-Shot Natural Language Processing Using Visual Imagination"
+    authors: "W Yao, H Zhang, X Wang, D Yu, J Chen, Y Yang"
+    number: "US Patent 12,468,896"
+    year: 2025
   - title: "Salience-Aware Cross-Attention for Abstractive Summarization"
     authors: "K Song, F Wang, X Wang, S Cho, D Yu"
     number: "US Patent 12,347,218"
-    year: 2025
-  - title: "Nonverbal Message Extraction and Generation"
-    authors: "D Yu, X Wang, H Mi, D Yu"
-    number: "US Patent App. 18/384,428"
     year: 2025
   - title: "Unifying Text Segmentation and Long Document Summarization"
     authors: "S Cho, K Song, X Wang, D Yu"
     number: "US Patent 12,147,757"
     year: 2024
-  - title: "Method and Apparatus for One-Shot Natural Language Processing Using Visual Imagination"
-    authors: "W Yao, H Zhang, X Wang, D Yu, J Chen"
-    number: "US Patent App. 18/077,693"
-    year: 2024
   - title: "Data Processing Apparatus Configured to Recover a Network Connection"
     authors: "R Levy, L O'Gorman, X Wang"
     number: "US Patent 10,244,010"
     year: 2019
-  - title: "Recovering Images from Compressive Measurements Using Machine Learning"
-    authors: "H Jiang, JH Ahn, X Wang"
-    number: "US Patent App. 16/158,097"
-    year: 2018
-  - title: "Learning Apparatus Configured to Perform Accelerated Learning"
-    authors: "L O'Gorman, R Levy, X Wang"
-    number: "US Patent App. 15/443,136"
-    year: 2018
